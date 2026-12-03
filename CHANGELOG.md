@@ -4,6 +4,12 @@ Todos los cambios notables de este proyecto se documentan acá.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/)
 y el versionado, [SemVer](https://semver.org/lang/es/).
 
+## 2026-12-03 · 0.2.3 · Tarjetas en pestaña nueva
+
+- Cada tarjeta del panel abre su aplicación en una pestaña nueva; el panel de ITHub queda
+  abierto para saltar a otra.
+- «Capital Humano» pasa a llamarse **Portal de RRHH** en el catálogo.
+
 ## 2026-11-25 · 0.2.2 · Login directo sin app pendiente
 
 - «Para entrar a <app>…» sólo aparece cuando se llega al login desde una app (`/login?app=`).
