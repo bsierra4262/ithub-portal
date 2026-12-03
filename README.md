@@ -181,7 +181,7 @@ Catálogo inicial (se edita desde la pantalla **Aplicaciones**):
 | Inventario ITH | desarrollo.intellihelp.tech (empresa ITH) | admin, tecnico, viewer | etapa 2 |
 | Remitos y Comprobantes | remitos.intellihelp.tech | admin, operador | etapa 2 |
 | Rendición de Tickets | intellihelp.tech/comprobantes | admin, carga | etapa 2 |
-| Capital Humano | rrhh.intellihelp.tech | admin, hr, manager, employee | etapa 2 |
+| Portal de RRHH | rrhh.intellihelp.tech | admin, hr, manager, employee | etapa 2 |
 | Mesa de Ayuda (GLPI) | ayuda.intellihelp.tech | admin, tecnico, autoservicio | etapa 3 |
 | Tareas | tareas.intellihelp.tech | admin, usuario | etapa 3 |
 | Wiki (Outline) | wiki.intellihelp.tech | admin, miembro, lector | etapa 3 |

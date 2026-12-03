@@ -1,6 +1,7 @@
 <?php
 // Panel: banner de bienvenida (como RRHH), resumen para administradores y las
-// tarjetas de las aplicaciones a las que la persona tiene acceso.
+// tarjetas de las aplicaciones a las que la persona tiene acceso. Cada tarjeta
+// abre su app en una pestaña nueva: el panel queda abierto para saltar a otra.
 // También lo usa /vista-previa ($previa = true): el panel tal como lo ve otra
 // persona, con las tarjetas sin enlace.
 $previa = $previa ?? false;
@@ -69,7 +70,7 @@ $hoy = $dias[(int)date('w')] . ' ' . date('j') . ' de ' . $meses[(int)date('n')]
       $enlace = $habilitada && !$previa;
       $tag = $enlace ? 'a' : 'div';
     ?>
-    <<?= $tag ?> class="tarjeta<?= $habilitada ? '' : ' tarjeta-off' ?>"<?= $enlace ? ' href="' . e(url('ir', ['app' => $a['clave']])) . '"' : '' ?>
+    <<?= $tag ?> class="tarjeta<?= $habilitada ? '' : ' tarjeta-off' ?>"<?= $enlace ? ' href="' . e(url('ir', ['app' => $a['clave']])) . '" target="_blank" rel="noopener"' : '' ?>
        data-app="<?= e($texto) ?>" data-cat="<?= e($a['categoria']) ?>">
       <span class="tarjeta-cab">
         <span class="tarjeta-ico c-<?= e($a['color']) ?>"><?= icono($a['icono'], 'ico ico-app') ?></span>

@@ -35,7 +35,7 @@ return [
      'https://ithos.intellihelp.tech', 'robot', 'tinta', ['admin', 'usuario']],
 
     // --- Personas ---
-    ['rrhh', 'Capital Humano', 'Legajos, licencias, calendario y novedades de RRHH.', 'Personas', 60,
+    ['rrhh', 'Portal de RRHH', 'Legajos, licencias, calendario y novedades de RRHH.', 'Personas', 60,
      'https://rrhh.intellihelp.tech', 'personas', 'crema', ['admin', 'hr', 'manager', 'employee']],
 
     // --- Conocimiento ---
